@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animal Sound Match</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- School Header -->
+    <div class="school-header">
+      <div class="school-logo">
+        <div class="logo-icon">🏫</div>
+        <div class="school-info">
+          <h1 class="school-name">Sunshine Elementary School</h1>
+          <p class="school-motto">Learning Through Fun & Discovery</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- First Screen: Start -->
+    <div id="startScreen" class="screen">
+      <div class="card">
+        <button id="startBtn" class="playful-btn">
+          <span class="btn-text">Let's Play!</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Second Screen: Category Selection -->
+    <div id="categoryScreen" class="screen hidden">
+      <div class="card">
+        <h1>Choose Animal Category</h1>
+        <div class="categories-grid">
+          <div class="category-card" data-category="home">
+            <div class="category-icon">🏠</div>
+            <h3>Home Animals</h3>
+            <p>Pets and domestic animals</p>
+          </div>
+          <div class="category-card" data-category="wild">
+            <div class="category-icon">🦁</div>
+            <h3>Wild Animals</h3>
+            <p>Animals from the wild</p>
+          </div>
+          <div class="category-card" data-category="birds">
+            <div class="category-icon">🐦</div>
+            <h3>Birds</h3>
+            <p>Flying and feathered friends</p>
+          </div>
+          <div class="category-card" data-category="farm">
+            <div class="category-icon">🚜</div>
+            <h3>Farm Animals</h3>
+            <p>Animals from the farm</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Third Screen: Loading -->
+    <div id="loadingScreen" class="screen hidden">
+      <div class="card">
+        <div class="loading-content">
+          <h2>Loading Animals...</h2>
+          <div class="loading-animation">
+            <div class="bouncing-animals">
+              <div class="animal-bounce">🐱</div>
+              <div class="animal-bounce">🐶</div>
+              <div class="animal-bounce">🐘</div>
+              <div class="animal-bounce">🦁</div>
+            </div>
+            <div class="loading-dots">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+          <p class="loading-text">Getting ready for fun!</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fourth Screen: Game -->
+    <div id="gameScreen" class="screen hidden">
+      <div class="card">
+        <div class="game-title-bar">
+          <h1>Sound Match Animals</h1>
+          <button id="closeBtn" class="close-btn">×</button>
+        </div>
+        <div id="gameArea">
+          <!-- Animal Cards will appear here -->
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
